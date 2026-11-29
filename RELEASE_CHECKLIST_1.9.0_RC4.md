@@ -28,7 +28,7 @@
 - [x] Execution evidence format validates actual PASS vs declared tests, with exact build/source/phase and SHA256 artifacts.
 - [x] Catalog/template includes previously missing capability flags; regression coverage added.
 - [ ] Final exact-commit GitHub workflow and manifest integrity PASS after all edits.
-- [ ] Candidate cross-app applicability reviewed before proposed stable promotion.
+- [x] Candidate cross-app applicability **REGISTER COMPLETENESS ONLY** reviewed in `C05_Formal_Closure_2026-11-29.md`; outstanding app obligations remain PENDING.
 - [ ] Native runtime recovery/share/AI release requirements proven where supported (not by synthetic fixtures).
 All app projects remain unchanged during Standard consolidation.
 
@@ -48,7 +48,7 @@ This section **supersedes earlier promotion placement** of the cross-app runtime
 - [x] C-02 historical: PR head `d898962` CI 2/2; 47/47 tests; 138 catalog; 132 files checksum. **Re-run on next documentation head before promotion.**
 - [x] C-03: Calculator 1.15.0/64 R6 negative/PENDING pilot (development exit0, RC exit2, three negative cases); **NOT full app compliance**.
 - [ ] C-04: positive **genuine executed** native/unit rule and UI/screen-family or runtime evidence on the same exact app build with primary artifact SHA256 and runner/device provenance. Do not fabricate PASS.
-- [ ] C-05: verify and close cross-app capability/N/A and baseline/evidence register without converting app PENDING to PASS.
+- [x] C-05: central source-backed capability/ownership register **COMPLETE** (45/45 fields; 29 scope-PENDING, 14 source-present, 2 source conflicts). See `C05_Formal_Closure_2026-11-29.md`; no app release PASS implied.
 - [x] C-06 governance principle approved by owner; ADR and PR text documented as a candidate. **Candidate doc CI pending.**
 - [ ] C-07: latest-head CI + checksum + release metadata/risk review, then *separate explicit owner approval* for merge/tag.
 
@@ -68,5 +68,16 @@ This section **supersedes earlier promotion placement** of the cross-app runtime
 - [x] Owner-approved scope freeze: `STD-RELEASE-COMMS-001` accepted for a future minor after 1.9.0; 138 machine-readable RC4 rules preserved.
 - [ ] New merge-head checksum and GitHub CI verification, including 138-rule/119-stable-ID checks.
 - [ ] C-04 real positive native + UI/runtime evidence accepted by the RC4 validator (no simulated PASS).
-- [ ] C-05 formally reviewed capability/N/A register with exact known baselines and accountable app gates.
+- [x] C-05: complete factual cross-app status register, including **PENDING** for unproven N/A, exact audited baselines and individual app ownership; `C05_Formal_Capability_Register_2026-11-29.json`.
 - [ ] C-07 final risk/release review and **new separate owner approval** before merge/tag to stable.
+
+## Central C-05 source-backed register close — 29 November 2026
+
+- [x] Five apps and nine capability dimensions each, 45/45 documented; source presence is not runtime pass.
+- [x] Current ZIP SHA256/CRC reverified for Calculator B64 R6, TradeBook B280, Lex Drive B325; Strazca B135 and Wallet B94 retain historical 22 October source-audit provenance (not freshly reverified).
+- [x] Unknown/absent-in-search scopes remain 29 explicit PENDING, not guessed FALSE/N/A; 14 source-positive and 2 source/conflict markers tracked with owner IbaJuraj and app-specific pending release gates.
+- [x] Latest November app versions shown as later context only; no conformance PASS transferred to them. Strazca 1.62.0 B152 public does not imply RC4 adoption.
+- [ ] C-04 remains hard-blocked until genuine same-build native + UI/runtime positive result accepted by RC4 validator.
+- [ ] C-07 separate stable merge/tag approval remains outstanding. No promotion now.
+
+See `C05_Formal_Closure_2026-11-29.md` and `C05_Formal_Capability_Register_2026-11-29.json`.
