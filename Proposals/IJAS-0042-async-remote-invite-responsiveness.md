@@ -1,9 +1,9 @@
-# IJAS-0034 — Async Remote Invite Responsiveness
+# IJAS-0042 — Async Remote Invite Responsiveness
 
 **Status:** accepted  
 **Target:** 1.9.0 RC1  
 **Date:** 2026-09-16  
-**Renumbered:** 2026-09-17 from an unpublished colliding draft ID `IJAS-0012`
+**Proposal ID corrected:** 2026-11-29 (historical draft alias `IJAS-0034`; original 2026-09-17 rename from colliding unpublished `IJAS-0012`)
 
 ## Problem
 
@@ -49,4 +49,4 @@ On Swift/SwiftUI, a dedicated actor for CloudKit invitation transport is an acce
 
 ## ID correction
 
-`IJAS-0012` was already assigned to **Header Family Alignment Contract** and remains historically owned by that proposal. The async proposal therefore uses the next free proposal identity `IJAS-0034`; no published historical proposal ID is repurposed.
+`IJAS-0012` was already assigned to **Header Family Alignment Contract** and remains historically owned by that proposal. The async proposal was initially assigned `IJAS-0034` in September. Main merged a different accepted proposal with that number on 27 November 2026 (PR #14). To preserve both proposals and the unchanged normative rule `STD-ASYNC-002`, this document is reassigned to **IJAS-0042**. Historical mentions of `IJAS-0034` for async describe the old draft alias, not the current proposal identity.

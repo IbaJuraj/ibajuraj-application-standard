@@ -51,7 +51,7 @@ Platí najmä:
 
 Referenčný dôvod zavedenia: runtime audit Strážca Termínov Build 120 Phase 14A R12, kde CloudKit invite/cancel flow vykazoval približne 10-sekundový UI lag pri orchestration izolovanej na `MainActor`.
 
-Schválený návrh: `Proposals/IJAS-0034-async-remote-invite-responsiveness.md`.
+Schválený návrh: `Proposals/IJAS-0042-async-remote-invite-responsiveness.md`.
 
 ## 4. Authoritative source contract
 
@@ -461,3 +461,7 @@ Ostatné nové RC2 pravidlá sú cross-app release-quality kontrakty. Konkrétny
 `standard-v1.8.0` zostáva stabilná verejná autorita.
 
 `standard-1.9.0-rc4-data-continuity-updates` je kandidátska vetva nad RC3. Promotion na stable 1.9.0 vyžaduje validný **138-rule katalóg**, pilotné Release Inspector a AI dôkazy z RC3 aj nové cross-device backup/restore/share/update dôkazy z RC4. Stable 1.8.0 ostáva nezmenená.
+
+## Scope coordination — 29 November 2026 (informative, not a new RC4 rule)
+
+`IJAS-0034-release-communication-and-store-metadata.md` from merged main PR #14 is **accepted as a future proposal**, with `STD-RELEASE-COMMS-001` deferred to the next minor version after 1.9.0. No release-communications rule has been added to the 138-rule RC4 machine-readable catalog. The unrelated invite responsiveness proposal is now `IJAS-0042`; the existing `STD-ASYNC-002` contract remains unchanged. Stable 1.8.0 remains public authority until separate promotion approval.

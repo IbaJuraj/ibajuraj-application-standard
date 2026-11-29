@@ -2,6 +2,13 @@
 
 ## 1.9.0 RC4 – 2026-10-16 (candidate)
 
+### Main synchronization and scope freeze — 29 November 2026
+
+- Incorporated approved main PR #14 as a **proposal**, not as an additional RC4 rule: `IJAS-0034` release communications (`STD-RELEASE-COMMS-001`) is deferred to next minor after 1.9.0.
+- Renamed conflicting historical async proposal `IJAS-0034` to `IJAS-0042`; kept its existing normative `STD-ASYNC-002` unchanged.
+- Candidate catalog remains **138**; no application build, stable branch, release tag or production system changed.
+
+
 ### RC4 consolidation — 2026-10-16 (prior to app adoption)
 
 - **No rule IDs removed**, stable authority 1.8.0 unchanged, candidate count 138.

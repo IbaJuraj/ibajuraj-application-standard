@@ -41,7 +41,7 @@ IJAS-0001-strucny-nazov.md
 - `IJAS-0026-release-package-root-hygiene-and-build-history-archive.md` – proposed for Standard 1.7.1; spoločný kontrakt čistoty release rootu a archivácie historických build/runtime dokumentov.
 - `IJAS-0027-single-device-development-release-data-continuity.md` – proposed for Standard 1.7.1; zachovanie stabilných lokálnych dát a oddelenie environment-specific cloudových väzieb pri striedaní Xcode ↔ App Store/TestFlight na jednom fyzickom zariadení.
 - `IJAS-0033-authoritative-source-offline-citation-contract.md` – accepted for Standard 1.9.0 RC1; autoritatívny právny/regulačný podklad musí byť dostupný lokálne/offline, verzovaný a spätne dohľadateľný; externý oficiálny web je iba doplnkový zdroj.
-- `IJAS-0034-async-remote-invite-responsiveness.md` – accepted for Standard 1.9.0 RC1; remote invite/share/access flow nesmie blokovať interaktívnu odozvu UI/MainActor. Tento návrh bol prečíslovaný z nepublikovaného kolidujúceho draft ID `IJAS-0012`.
+- `IJAS-0042-async-remote-invite-responsiveness.md` – accepted for Standard 1.9.0 RC1; remote invite/share/access flow nesmie blokovať interaktívnu odozvu UI/MainActor. Historické draft aliasy `IJAS-0012` a `IJAS-0034`; norma `STD-ASYNC-002` zostáva nezmenená.
 
 - `IJAS-0035-release-candidate-quality-gate-intelligent-self-audit.md` – accepted for Standard 1.9.0 RC2; RC-only full audit, In-App Full App Check, release diff/risk audit, resilience/UI matrix, AI governance, Evidence Bundle and post-release feedback loop.
 - `IJAS-0036-ai-runtime-provider-safety-controlled-adaptation.md` – accepted for Standard 1.9.0 RC3; konsoliduje AI do siedmich kontraktov a pridáva provider/runtime fallback, input-output safety/regression a kontrolovanú adaptáciu/self-learning.
@@ -50,3 +50,4 @@ IJAS-0001-strucny-nazov.md
 - `IJAS-0038-safe-restore-cross-device-rollback.md` – accepted for RC4 candidate; preflight, checkpoint/rollback and isolated device restore proof.
 - `IJAS-0039-cloud-sharing-recipient-content-parity.md` – accepted for RC4 candidate; delivered content and two-account lifecycle distinct from invitation.
 - `IJAS-0040-app-update-notice-contract.md` – accepted for RC4 candidate; channel identity, successful-check retry and per-version snooze.
+- `IJAS-0034-release-communication-and-store-metadata.md` – accepted on main by PR #14, 27.11.2026; `STD-RELEASE-COMMS-001` normatívne odložené do nasledujúcej minor po 1.9.0, nie súčasť 138 RC4 pravidiel.

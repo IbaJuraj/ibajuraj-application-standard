@@ -61,3 +61,12 @@ This section **supersedes earlier promotion placement** of the cross-app runtime
 - [ ] Each app: provider update notice, RC3 AI runtime controls and Release Inspector **when capability-applicable**; source-backed N/A otherwise.
 
 **No app build generated, no main merge, no stable tag.** Central Standard may publish only after its own C-01…C-07 have actual PASS; existing per-app PENDING never becomes an implicit waiver.
+
+## 29 November 2026 main-sync reconciliation (candidate)
+
+- [x] Historical proposal number collision resolved: release communication remains `IJAS-0034`; async responsiveness moved to `IJAS-0042`, normative `STD-ASYNC-002` unchanged.
+- [x] Owner-approved scope freeze: `STD-RELEASE-COMMS-001` accepted for a future minor after 1.9.0; 138 machine-readable RC4 rules preserved.
+- [ ] New merge-head checksum and GitHub CI verification, including 138-rule/119-stable-ID checks.
+- [ ] C-04 real positive native + UI/runtime evidence accepted by the RC4 validator (no simulated PASS).
+- [ ] C-05 formally reviewed capability/N/A register with exact known baselines and accountable app gates.
+- [ ] C-07 final risk/release review and **new separate owner approval** before merge/tag to stable.
