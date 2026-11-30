@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.1 — PATCH candidate, 2026-11-30 (NOT PUBLISHED)
+- Fix optional nested execution-report `app.sourceRevision` mismatch detection; retain support for legacy reports omitting the nested field (PR #17 source patch).
+- Consolidate proposed release metadata, schema, templates, documentation and complete file hashes for 1.9.1 review.
+- No changes to all 138 catalog rule objects; no new MUST, no per-app adoption, no modifications of published 1.9.0 tag.
+- Release promotion requires an independent owner decision; candidate CI PASS is not permission to merge/tag.
+
 ## 1.9.0 — stable promotion preparation, 2026-11-30
 - Prepared promotion of 138 normatively unchanged RC4 rule records to active 1.9.0 metadata, schema, release notes and complete integrity manifest.
 - Central C-04 native+ROOT UI pilot accepted with authentic primary evidence; incomplete app acceptance remains PENDING.

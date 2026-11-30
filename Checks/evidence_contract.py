@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact-build execution evidence checks for IbaJuraj Standard 1.9.0.
+"""Exact-build execution evidence checks for IbaJuraj Standard 1.9.1.
 
 This validates recorded results, scope, and primary artifact integrity; it does
 not manufacture an execution or replace independent runtime acceptance.
@@ -56,6 +56,10 @@ def load_execution_report(app, manifest, catalog, phase, errors):
     revision = app_id.get("sourceRevision")
     if not isinstance(revision, str) or not REVISION.fullmatch(revision):
         errors.append("STD-EVIDENCE-001 manifest sourceRevision must be 40/64 hex digits")
+    # The nested identity is optional in older evidence, but if supplied it
+    # must not contradict the exact app source revision in the manifest.
+    if isinstance(identity, dict) and "sourceRevision" in identity and identity["sourceRevision"] != revision:
+        errors.append("STD-EVIDENCE-001 execution evidence app.sourceRevision mismatch")
     if report.get("sourceRevision") != revision:
         errors.append("STD-EVIDENCE-001 sourceRevision mismatch")
     if not isinstance(report.get("results"), dict):

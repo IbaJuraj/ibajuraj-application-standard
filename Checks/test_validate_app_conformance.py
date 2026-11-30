@@ -541,4 +541,29 @@ class ValidatorTests(unittest.TestCase):
             self.assertEqual(self.runv(r).returncode,0)
         finally: td.cleanup()
 
+    def test_nested_app_source_revision_mismatch_is_rejected(self):
+        # Existing top-level revision remains consistent: only the nested app identity drifts.
+        td,r=self.make_app()
+        try:
+            file=r/'Evidence/STANDARD_EXECUTION_RESULTS.json'
+            evidence=json.loads(file.read_text())
+            evidence['app']['sourceRevision']='b'*40
+            file.write_text(json.dumps(evidence))
+            result=self.runv(r)
+            self.assertEqual(result.returncode,1,result.stdout)
+            self.assertIn('STD-EVIDENCE-001 execution evidence app.sourceRevision mismatch',result.stdout)
+        finally: td.cleanup()
+
+    def test_nested_app_source_revision_can_be_omitted_for_legacy_evidence(self):
+        # Do not break previously valid reports that only have the required top-level identity.
+        td,r=self.make_app()
+        try:
+            file=r/'Evidence/STANDARD_EXECUTION_RESULTS.json'
+            evidence=json.loads(file.read_text())
+            evidence['app'].pop('sourceRevision',None)
+            file.write_text(json.dumps(evidence))
+            result=self.runv(r)
+            self.assertEqual(result.returncode,0,result.stdout)
+        finally: td.cleanup()
+
 if __name__=='__main__': unittest.main()

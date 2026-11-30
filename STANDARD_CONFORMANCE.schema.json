@@ -13,7 +13,7 @@
   ],
   "properties": {
     "standardVersion": {
-      "const": "1.9.0"
+      "const": "1.9.1"
     },
     "standardCandidate": {
       "const": null
