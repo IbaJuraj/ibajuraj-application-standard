@@ -1,0 +1,799 @@
+{
+  "schemaVersion": 3,
+  "date": "2026-11-29",
+  "gate": "C-05",
+  "centralStatus": "C05_REGISTER_COMPLETE_POSITIVE_DOCUMENTARY_GATE; APP_ACCEPTANCE_PENDING",
+  "methodology": "Formal central C-05 documented register: 2026-10-22 static source audit of five exact baselines; original archive SHA256+ZIP CRC reverified 2026-11-29 for Calculator, TradeBook, Lex Drive (3/5); Strazca/Wallet retained historical source audit without claiming new source verification; current handoffs used ONLY for subsequent build/public context. Unknown/unfound capabilities remain PENDING, never converted into FALSE/N/A; source presence is not runtime conformance.",
+  "pr": {
+    "url": "https://github.com/IbaJuraj/ibajuraj-application-standard/pull/13",
+    "head": "a860632b1dfbc691bbdb45a958c628045ab73c9b"
+  },
+  "owner": "IbaJuraj (project owner); individual app gates owned by app maintainer",
+  "apps": [
+    {
+      "name": "Kalkulačka 2v1",
+      "auditedBaseline": {
+        "version": "1.15.0",
+        "build": "64 R6",
+        "sourceZip": "JurajCalc_v1.15.0_Build_64_R6_Voice_Equals_Finish_Routing_WORKING_NOT_RELEASE(2).zip",
+        "sha256": "f4794939893b7d3847449bfbe914f51376e57722c0908f920c68b7e12b130b3a",
+        "manifest": {
+          "standard": "1.8.0",
+          "build": "64"
+        },
+        "targetDeviceFamily": "1 (iPhone; compatible iPad only)"
+      },
+      "laterContextNotReverified": "1.15.0 Build 64 R10 WORKING (runtime mínus still open)",
+      "capabilities": {
+        "portable_backup": {
+          "label": "Prenosná používateľská záloha",
+          "sourceObservation": "NO_USER_FEATURE_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "user_restore": {
+          "label": "Obnova používateľských dát",
+          "sourceObservation": "NO_USER_FEATURE_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "persistent_shared_content": {
+          "label": "Trvalé zdieľanie obsahu",
+          "sourceObservation": "NO_USER_FEATURE_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "app_update_notice": {
+          "label": "Upozornenia na aktualizácie",
+          "sourceObservation": "NO_UPDATE_SERVICE_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [
+            "JurajCalc/ContentView.swift:405-407 App Store share/review links ONLY, not update notices"
+          ],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "on_device_generative_AI": {
+          "label": "Generatívna AI na zariadení",
+          "sourceObservation": "NO_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "cloud_generative_AI": {
+          "label": "Cloudová generatívna AI",
+          "sourceObservation": "NO_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "AI_release_review": {
+          "label": "AI review / Release Inspector",
+          "sourceObservation": "NO_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "in_app_language_selector": {
+          "label": "Výber jazyka v aplikácii",
+          "sourceObservation": "PRESENT_IN_CODE",
+          "status": "SOURCE_PRESENT_REVIEW_PENDING",
+          "evidence": [
+            "JurajCalc/ContentView.swift:395 @AppStorage(\"appLanguageOption_v1_2\")"
+          ],
+          "centralRegisterDecision": "TRUE_SOURCE_OBSERVED; RUNTIME_PENDING",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "authoritative_normative_sources": {
+          "label": "Autoritatívne právne zdroje",
+          "sourceObservation": "NO_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        }
+      },
+      "accountableStatus": "PENDING_EXACT_APP_RELEASE_VALIDATION",
+      "openEvidence": [
+        "Build64 R6 real .xcresult 52/52 PASS historically; positive UI/runtime evidence accepted by validator C-04 still PENDING. Voice2 minus runtime failure remains app PENDING.",
+        "Seven applicable screen-family RC4 proofs absent; FULL APP RC PENDING"
+      ],
+      "laterNotes": "Voice2 reálny „mínus“ v R9 FAIL; R10 nemá potvrdené natívne a runtime PASS. R6 má autentický 52/52 .xcresult; UI screenshoty existujú, no C-04 pozitívne prijatie validátorom nie je preukázané.",
+      "nextAppAction": "Resolve exact-current source capability flags and require original exact-build execution evidence before that app release.",
+      "currentPortfolioContextFromHandoff": {
+        "source": "1.15.0 Build 64 R10 WORKING (runtime mínus still open)",
+        "public": "1.14.0 Build 59 historically; current storefront not independently verified"
+      },
+      "sourceVerification": {
+        "mode": "CURRENT_ZIP_REOPENED",
+        "sourceZip": "JurajCalc_v1.15.0_Build_64_R6_Voice_Equals_Finish_Routing_WORKING_NOT_RELEASE(2).zip",
+        "sha256": "f4794939893b7d3847449bfbe914f51376e57722c0908f920c68b7e12b130b3a",
+        "entryCount": 269,
+        "zipCRC": "PASS",
+        "rootManifest": "JurajCalc_v1.15.0_Build_64_R6_Voice_Equals_Finish_Routing_WORKING_NOT_RELEASE/STANDARD_CONFORMANCE.json"
+      },
+      "auditStatus": "C05_ACCOUNTED_FOR_APP_RC_UNAPPROVED",
+      "accountableOwner": "IbaJuraj / individual application maintainer"
+    },
+    {
+      "name": "TradeBook",
+      "auditedBaseline": {
+        "version": "2.1.0",
+        "build": "280",
+        "sourceZip": "TradeBook_v2.1.0_Build_280_Architecture_Project_Cleanup_WORKING_NOT_RELEASE(1).zip",
+        "sha256": "f0a4a098f038ed7b9e076bd5e8302165c556f156f72d72efc2ff7ab01fc2e95d",
+        "manifest": {
+          "standard": "NOT_FOUND_IN_ZIP",
+          "build": "NOT_FOUND_IN_ZIP"
+        },
+        "targetDeviceFamily": "1,2 (iPhone and iPad target; physical iPad UI unverified)"
+      },
+      "laterContextNotReverified": "2.1.0 Build 300 R6 / iOS Identity Fix R1 SOURCE CANDIDATE (native pending)",
+      "capabilities": {
+        "portable_backup": {
+          "label": "Prenosná používateľská záloha",
+          "sourceObservation": "PRESENT_IN_CODE",
+          "status": "SOURCE_PRESENT_REVIEW_PENDING",
+          "evidence": [
+            "TradeBook/Views/Settings/TradeBookBackupRecoveryView.swift:60,71-89 user-initiated export UI",
+            "TradeBook/Services/Backup/TradeBookEncryptedArchive.swift:1-5 CryptoKit encrypted archive"
+          ],
+          "centralRegisterDecision": "TRUE_SOURCE_OBSERVED; RUNTIME_PENDING",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "user_restore": {
+          "label": "Obnova používateľských dát",
+          "sourceObservation": "PRESENT_IN_CODE",
+          "status": "SOURCE_PRESENT_REVIEW_PENDING",
+          "evidence": [
+            "TradeBook/Services/Backup/TradeBookColdStartRestore.swift:4-5,57-59 staged physical store restore",
+            "TradeBook/Views/Settings/TradeBookBackupRecoveryView.swift:109-147 choose and schedule restore"
+          ],
+          "centralRegisterDecision": "TRUE_SOURCE_OBSERVED; RUNTIME_PENDING",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "persistent_shared_content": {
+          "label": "Trvalé zdieľanie obsahu",
+          "sourceObservation": "NO_USER_FEATURE_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "app_update_notice": {
+          "label": "Upozornenia na aktualizácie",
+          "sourceObservation": "NO_UPDATE_SERVICE_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "on_device_generative_AI": {
+          "label": "Generatívna AI na zariadení",
+          "sourceObservation": "PRESENT_CONDITIONAL_IN_CODE",
+          "status": "SOURCE_PRESENT_REVIEW_PENDING",
+          "evidence": [
+            "TradeBook/Analysis/ReleaseInspector/ReleaseInspectorOnDeviceAIReviewService.swift:256-272 Foundation Models gated on system support"
+          ],
+          "centralRegisterDecision": "TRUE_SOURCE_OBSERVED; RUNTIME_PENDING",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "cloud_generative_AI": {
+          "label": "Cloudová generatívna AI",
+          "sourceObservation": "NO_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "AI_release_review": {
+          "label": "AI review / Release Inspector",
+          "sourceObservation": "PRESENT_IN_CODE",
+          "status": "SOURCE_PRESENT_REVIEW_PENDING",
+          "evidence": [
+            "TradeBook/Analysis/ReleaseInspector/ReleaseInspectorAIReviewService.swift:83-95 AI runtime route"
+          ],
+          "centralRegisterDecision": "TRUE_SOURCE_OBSERVED; RUNTIME_PENDING",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "in_app_language_selector": {
+          "label": "Výber jazyka v aplikácii",
+          "sourceObservation": "UNVERIFIED",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "authoritative_normative_sources": {
+          "label": "Autoritatívne právne zdroje",
+          "sourceObservation": "NOT_APPLICABLE_AS_LEGAL_NORMATIVE",
+          "status": "SOURCE_GROUNDED_NA_CANDIDATE",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        }
+      },
+      "accountableStatus": "PENDING_EXACT_APP_RELEASE_VALIDATION",
+      "openEvidence": [
+        "No STANDARD_CONFORMANCE.json anywhere in ZIP; central RC4 adoption manifest missing",
+        "Native Build280 PASS not in provided primary logs, physical iPad restore/rollback PENDING",
+        "Conditional AI runtime readiness and exact-device proof pending"
+      ],
+      "laterNotes": "Finančná reconciliácia a iPad recovery nie sú schválené; nejde o centrálny blocker po IJAS-0041.",
+      "nextAppAction": "Resolve exact-current source capability flags and require original exact-build execution evidence before that app release.",
+      "currentPortfolioContextFromHandoff": {
+        "source": "2.1.0 Build 300 R6 / iOS Identity Fix R1 SOURCE CANDIDATE (native pending)",
+        "public": "private app, no public release"
+      },
+      "sourceVerification": {
+        "mode": "CURRENT_ZIP_REOPENED",
+        "sourceZip": "TradeBook_v2.1.0_Build_280_Architecture_Project_Cleanup_WORKING_NOT_RELEASE(1).zip",
+        "sha256": "f0a4a098f038ed7b9e076bd5e8302165c556f156f72d72efc2ff7ab01fc2e95d",
+        "entryCount": 1089,
+        "zipCRC": "PASS",
+        "rootManifest": null
+      },
+      "auditStatus": "C05_ACCOUNTED_FOR_APP_RC_UNAPPROVED",
+      "accountableOwner": "IbaJuraj / individual application maintainer"
+    },
+    {
+      "name": "Strážca Termínov",
+      "auditedBaseline": {
+        "version": "1.62.0",
+        "build": "135 R2",
+        "sourceZip": "StrazcaTerminov_v1.62.0_Build_135_R2_Settings_Widget_Backup_Standard_WORKING_NOT_RELEASE(2).zip",
+        "sha256": "c390df49fd4f88e915b08ec7053ed151a927cc92d8e429384b6ce63319fcd0c4",
+        "manifest": {
+          "standard": "1.8.0",
+          "build": "135"
+        },
+        "targetDeviceFamily": "1,2 (iPhone/iPad target)"
+      },
+      "laterContextNotReverified": "1.62.1 Build 153 R57 WORKING hotfix (native pending)",
+      "capabilities": {
+        "portable_backup": {
+          "label": "Prenosná používateľská záloha",
+          "sourceObservation": "PRESENT_IN_CODE",
+          "status": "SOURCE_PRESENT_REVIEW_PENDING",
+          "evidence": [
+            "StrazcaTerminov/Store/DemoStore+BackupExport.swift:23-40 local backups",
+            "StrazcaTerminov/Store/DemoStore+BackupExport.swift:92-109 export/Drive backup"
+          ],
+          "centralRegisterDecision": "TRUE_SOURCE_OBSERVED; RUNTIME_PENDING",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "user_restore": {
+          "label": "Obnova používateľských dát",
+          "sourceObservation": "PRESENT_IN_CODE",
+          "status": "SOURCE_PRESENT_REVIEW_PENDING",
+          "evidence": [
+            "StrazcaTerminov/Store/DemoStore+BackupExport.swift:170-185 restore preflight and apply",
+            "StrazcaTerminov/Foundation/Backup/IBFRestoreEngine.swift:60 staged restore logic"
+          ],
+          "centralRegisterDecision": "TRUE_SOURCE_OBSERVED; RUNTIME_PENDING",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "persistent_shared_content": {
+          "label": "Trvalé zdieľanie obsahu",
+          "sourceObservation": "PRESENT_IN_CODE",
+          "status": "SOURCE_PRESENT_REVIEW_PENDING",
+          "evidence": [
+            "StrazcaTerminov/Store/DemoStore+SharedCloudSync.swift:30-45 shared snapshot/publish",
+            "StrazcaTerminov/Foundation/Sync/CloudKitSyncProvider+AgendaTransport.swift:4-33 CKRecord shared space"
+          ],
+          "centralRegisterDecision": "TRUE_SOURCE_OBSERVED; RUNTIME_PENDING",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "app_update_notice": {
+          "label": "Upozornenia na aktualizácie",
+          "sourceObservation": "PRESENT_WITH_SOURCE_GAP",
+          "status": "SOURCE_CONFLICT_PENDING",
+          "evidence": [
+            "StrazcaTerminov/Services/Updates/AppUpdateService.swift:19-20 App Store ID 6779741336 / 24-hour interval",
+            "StrazcaTerminov/Services/Updates/AppUpdateService.swift:26-35 sets last-check timestamp BEFORE fetch",
+            "StrazcaTerminov/Services/Updates/AppUpdateService.swift:66-72 remindLater only clears in-memory availableUpdate; no per-version persistent snooze found"
+          ],
+          "centralRegisterDecision": "TRUE_SOURCE_OBSERVED_WITH_CONFLICT; APP_RELEASE_PENDING",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "on_device_generative_AI": {
+          "label": "Generatívna AI na zariadení",
+          "sourceObservation": "NO_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "cloud_generative_AI": {
+          "label": "Cloudová generatívna AI",
+          "sourceObservation": "NO_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "AI_release_review": {
+          "label": "AI review / Release Inspector",
+          "sourceObservation": "NO_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "in_app_language_selector": {
+          "label": "Výber jazyka v aplikácii",
+          "sourceObservation": "UNVERIFIED",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "authoritative_normative_sources": {
+          "label": "Autoritatívne právne zdroje",
+          "sourceObservation": "NO_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        }
+      },
+      "accountableStatus": "PENDING_EXACT_APP_RELEASE_VALIDATION",
+      "openEvidence": [
+        "Current public R56 and hotfix R57 are newer than 2026-10-22 B135 source audit. DS-AUD-01/02 safety issues identified and R57 portable test PASS; native R57/physical tests PENDING. Do not reuse B135 update-service gap as verified current R57 defect.",
+        "CRITICAL SOURCE GAP: AppUpdateService gates retries with 24h timestamp recorded before failed network request; no bounded shorter failure retry. Per-version durable snooze not shown. Evaluate against STD-UPDATE-001 before app release.",
+        "Recipient content parity and edit/revoke unverified on separate account",
+        "Backup integrity/actual restore on physical device unverified"
+      ],
+      "laterNotes": "Aktualizačná služba má identifikovanú možnú 24-hodinovú blokáciu opakovania po neúspešnom pokuse; príjemca/obnova PENDING.",
+      "nextAppAction": "Resolve exact-current source capability flags and require original exact-build execution evidence before that app release.",
+      "currentPortfolioContextFromHandoff": {
+        "source": "1.62.1 Build 153 R57 WORKING hotfix (native pending)",
+        "public": "1.62.0 Build 152 R56 public Slovakia, News pilot observed PASS"
+      },
+      "sourceVerification": {
+        "mode": "HISTORICAL_SOURCE_AUDIT_ONLY",
+        "sourceSha256": "c390df49fd4f88e915b08ec7053ed151a927cc92d8e429384b6ce63319fcd0c4",
+        "sourceAuditDate": "2026-10-22",
+        "auditReport": "IbaJuraj_Standard_RC4_C04_C05_Actual_Evidence_and_Source_Capability_Audit_2026-10-22.md",
+        "currentZipReopened": false
+      },
+      "auditStatus": "C05_ACCOUNTED_FOR_APP_RC_UNAPPROVED",
+      "accountableOwner": "IbaJuraj / individual application maintainer"
+    },
+    {
+      "name": "Peňaženka Kariet",
+      "auditedBaseline": {
+        "version": "1.6.0",
+        "build": "94 R8",
+        "sourceZip": "PenazenkaKariet_v1.6.0_Build94_R8_P2_Widget_Sync_Clarity_WORKING_NOT_RELEASE(2).zip",
+        "sha256": "6bcec4d9f744d869c51c6705a9cd7619d24ad72ccc5dc2ad4e50b396402b5c9b",
+        "manifest": {
+          "standard": "1.8.0",
+          "build": "93 (STALE)"
+        },
+        "targetDeviceFamily": "1 (iPhone; iPad compatibility only)"
+      },
+      "laterContextNotReverified": "1.6.0 Build 94 R8 last native confirmed 2026-10-21 (newer exact source not established)",
+      "capabilities": {
+        "portable_backup": {
+          "label": "Prenosná používateľská záloha",
+          "sourceObservation": "PRESENT_IN_CODE",
+          "status": "SOURCE_PRESENT_REVIEW_PENDING",
+          "evidence": [
+            "PenazenkaKariet/Store/WalletStore.swift:51-58 encrypted personal .pkbackup + recovery key"
+          ],
+          "centralRegisterDecision": "TRUE_SOURCE_OBSERVED; RUNTIME_PENDING",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "user_restore": {
+          "label": "Obnova používateľských dát",
+          "sourceObservation": "PRESENT_IN_CODE",
+          "status": "SOURCE_PRESENT_REVIEW_PENDING",
+          "evidence": [
+            "PenazenkaKariet/Store/WalletStore.swift:63-80 encrypted restore with cloud fail-closed"
+          ],
+          "centralRegisterDecision": "TRUE_SOURCE_OBSERVED; RUNTIME_PENDING",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "persistent_shared_content": {
+          "label": "Trvalé zdieľanie obsahu",
+          "sourceObservation": "PRESENT_IN_CODE",
+          "status": "SOURCE_PRESENT_REVIEW_PENDING",
+          "evidence": [
+            "PenazenkaKariet/Core/Sharing/SharedWallets/WalletSharedCloudService.swift:45-96 persistent CKRecord encrypted shared payload",
+            "PenazenkaKariet/Views/Settings/Sharing/WalletSharedWalletDetailView.swift user-facing shared wallet UI"
+          ],
+          "centralRegisterDecision": "TRUE_SOURCE_OBSERVED; RUNTIME_PENDING",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "app_update_notice": {
+          "label": "Upozornenia na aktualizácie",
+          "sourceObservation": "PRESENT_IN_CODE",
+          "status": "SOURCE_PRESENT_REVIEW_PENDING",
+          "evidence": [
+            "PenazenkaKariet/Core/AppFoundation/WalletAppUpdateService.swift:21-32 separately tracked success, attempt, version-snooze; short retry",
+            "PenazenkaKariet/Core/AppFoundation/WalletAppUpdateService.swift:72-95 Apple lookup, bundle ID, success timestamp"
+          ],
+          "centralRegisterDecision": "TRUE_SOURCE_OBSERVED; RUNTIME_PENDING",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "on_device_generative_AI": {
+          "label": "Generatívna AI na zariadení",
+          "sourceObservation": "NO_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "cloud_generative_AI": {
+          "label": "Cloudová generatívna AI",
+          "sourceObservation": "NO_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "AI_release_review": {
+          "label": "AI review / Release Inspector",
+          "sourceObservation": "NO_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "in_app_language_selector": {
+          "label": "Výber jazyka v aplikácii",
+          "sourceObservation": "PRESENT_IN_CODE",
+          "status": "SOURCE_PRESENT_REVIEW_PENDING",
+          "evidence": [
+            "PenazenkaKariet/Core/AppFoundation/WalletLocalization.swift:60-90 stored preferred language and selection"
+          ],
+          "centralRegisterDecision": "TRUE_SOURCE_OBSERVED; RUNTIME_PENDING",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "authoritative_normative_sources": {
+          "label": "Autoritatívne právne zdroje",
+          "sourceObservation": "NO_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        }
+      },
+      "accountableStatus": "PENDING_EXACT_APP_RELEASE_VALIDATION",
+      "openEvidence": [
+        "Root STANDARD_CONFORMANCE.json build=93 while project ZIP is Build94 R8: exact-build metadata mismatch",
+        "Two independent accounts full receive/edit/revoke and second-device cloud recovery unverified",
+        "Native R8 primary XCResult/build result not in provided evidence"
+      ],
+      "laterNotes": "Manifest hovorí build 93 pri zdrojovom builde 94; dvojúčet a obnova PENDING.",
+      "nextAppAction": "Resolve exact-current source capability flags and require original exact-build execution evidence before that app release.",
+      "currentPortfolioContextFromHandoff": {
+        "source": "1.6.0 Build 94 R8 last native confirmed 2026-10-21 (newer exact source not established)",
+        "public": "1.5.4 historically Ready for Distribution"
+      },
+      "sourceVerification": {
+        "mode": "HISTORICAL_SOURCE_AUDIT_ONLY",
+        "sourceSha256": "6bcec4d9f744d869c51c6705a9cd7619d24ad72ccc5dc2ad4e50b396402b5c9b",
+        "sourceAuditDate": "2026-10-22",
+        "auditReport": "IbaJuraj_Standard_RC4_C04_C05_Actual_Evidence_and_Source_Capability_Audit_2026-10-22.md",
+        "currentZipReopened": false
+      },
+      "auditStatus": "C05_ACCOUNTED_FOR_APP_RC_UNAPPROVED",
+      "accountableOwner": "IbaJuraj / individual application maintainer"
+    },
+    {
+      "name": "Lex Drive",
+      "auditedBaseline": {
+        "version": "1.23.0",
+        "build": "325",
+        "sourceZip": "LexDrive_v1.23.0_Build_325_RC_VALIDATION_PENDING.zip",
+        "sha256": "a526c979dc3034fdd02d5a460d03238ed4ea871212b09243ab2b2bfafd7b7153",
+        "manifest": {
+          "standard": "1.8.0",
+          "build": "325"
+        },
+        "targetDeviceFamily": "1 (iPhone)"
+      },
+      "laterContextNotReverified": "1.26.0 Build 332 R12-E18 diagnostic (backend staging HOLD)",
+      "capabilities": {
+        "portable_backup": {
+          "label": "Prenosná používateľská záloha",
+          "sourceObservation": "NO_USER_FEATURE_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "user_restore": {
+          "label": "Obnova používateľských dát",
+          "sourceObservation": "NO_USER_FEATURE_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "persistent_shared_content": {
+          "label": "Trvalé zdieľanie obsahu",
+          "sourceObservation": "NO_USER_FEATURE_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "app_update_notice": {
+          "label": "Upozornenia na aktualizácie",
+          "sourceObservation": "NO_UPDATE_SERVICE_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "on_device_generative_AI": {
+          "label": "Generatívna AI na zariadení",
+          "sourceObservation": "PRESENT_CONDITIONAL_IN_CODE_BUT_MANIFEST_FALSE",
+          "status": "SOURCE_CONFLICT_PENDING",
+          "evidence": [
+            "Sources/LegalKnowledgeEngine/Engines/SemanticLegalUnderstandingEngine.swift:76-85 auto routes via Foundation Models",
+            "Sources/LegalKnowledgeEngine/Engines/SemanticLegalUnderstandingEngine.swift:578-621 SystemLanguageModel + LanguageModelSession",
+            "Sources/LegalKnowledgeEngine/Engines/UniversalLegalConversationComposer.swift:184-191 generated legal answer labeled appleFoundationModel",
+            "Sources/LegalKnowledgeEngine/Engines/LegalAssistantIntentRouting.swift:67-72 Foundation Models intent routing",
+            "Package.swift:5-13 LegalKnowledgeEngine target includes Sources/LegalKnowledgeEngine files",
+            "STANDARD_CONFORMANCE.json capabilities hasOnDeviceAI=false and hasGeneratedAssistance=false"
+          ],
+          "centralRegisterDecision": "TRUE_SOURCE_OBSERVED_WITH_CONFLICT; APP_RELEASE_PENDING",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "cloud_generative_AI": {
+          "label": "Cloudová generatívna AI",
+          "sourceObservation": "NO_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "AI_release_review": {
+          "label": "AI review / Release Inspector",
+          "sourceObservation": "NO_FOUND_DETERMINISTIC_INSPECTOR_PRESENT",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "in_app_language_selector": {
+          "label": "Výber jazyka v aplikácii",
+          "sourceObservation": "NO_FOUND",
+          "status": "NOT_FOUND_REQUIRE_SCOPE_CONFIRMATION",
+          "evidence": [],
+          "centralRegisterDecision": "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        },
+        "authoritative_normative_sources": {
+          "label": "Autoritatívne právne zdroje",
+          "sourceObservation": "PRESENT_IN_CODE",
+          "status": "SOURCE_PRESENT_REVIEW_PENDING",
+          "evidence": [
+            "Sources/LegalKnowledgeEngine/Content/LegalSourceRegistryCatalog.swift: legal effective-date registry",
+            "Sources/LegalKnowledgeEngine/UI/LexDriveReleaseInspector.swift:84-85 inspector explicitly cannot itself certify legal/device release"
+          ],
+          "centralRegisterDecision": "TRUE_SOURCE_OBSERVED; RUNTIME_PENDING",
+          "appAcceptance": "PENDING",
+          "sourceEvidenceAsOf": "2026-10-22 (reopened ZIP for 3/5 on 2026-11-29 as marked separately)",
+          "owner": "IbaJuraj / individual application maintainer",
+          "resolutionNextAppRelease": "Confirm actual UI/feature exposure, build-scoped capability flags, and own release-candidate evidence; no extra microbuild for central C-05."
+        }
+      },
+      "accountableStatus": "PENDING_EXACT_APP_RELEASE_VALIDATION",
+      "openEvidence": [
+        "SOURCE / METADATA INCONSISTENCY: conditional, reachable generative AI route but hasOnDeviceAI=false / hasGeneratedAssistance=false in stable-1.8 manifest. Do not carry false N/A into RC4; confirm feature flags and runtime enablement",
+        "Remote legal package rollback is NOT a user portable backup restore; do not misapply STD-BACKUP-002",
+        "B325 current-law temporal provenance + exact-native/Archive Validate pending"
+      ],
+      "laterNotes": "Podmienečná Foundation Models vetva je v rozpore s false AI flags; právna temporalita a release kontroly sú samostatný aplikačný gate.",
+      "nextAppAction": "Resolve exact-current source capability flags and require original exact-build execution evidence before that app release.",
+      "currentPortfolioContextFromHandoff": {
+        "source": "1.26.0 Build 332 R12-E18 diagnostic (backend staging HOLD)",
+        "public": "latest public release not verified in this evidence review"
+      },
+      "sourceVerification": {
+        "mode": "CURRENT_ZIP_REOPENED",
+        "sourceZip": "LexDrive_v1.23.0_Build_325_RC_VALIDATION_PENDING.zip",
+        "sha256": "a526c979dc3034fdd02d5a460d03238ed4ea871212b09243ab2b2bfafd7b7153",
+        "entryCount": 6128,
+        "zipCRC": "PASS",
+        "rootManifest": "LexDrive_v1.23.0_Build_325_RC_VALIDATION_PENDING/STANDARD_CONFORMANCE.json"
+      },
+      "auditStatus": "C05_ACCOUNTED_FOR_APP_RC_UNAPPROVED",
+      "accountableOwner": "IbaJuraj / individual application maintainer"
+    }
+  ],
+  "scope": "Central governance IJAS-0041 C-05 only: truthful capability and app-release ownership inventory; does not approve any app release, C-04, C-07 or 1.9.0 stable publication.",
+  "evidenceRecord": "Standard_C05_Closure_2026-11-29.md",
+  "confirmationScope": "Documentation completeness and ownership only; app-level source flags must be revalidated on exact nominated RC build.",
+  "recheck": {
+    "Kalkulačka 2v1": {
+      "mode": "CURRENT_ZIP_REOPENED",
+      "sourceZip": "JurajCalc_v1.15.0_Build_64_R6_Voice_Equals_Finish_Routing_WORKING_NOT_RELEASE(2).zip",
+      "sha256": "f4794939893b7d3847449bfbe914f51376e57722c0908f920c68b7e12b130b3a",
+      "entryCount": 269,
+      "zipCRC": "PASS",
+      "rootManifest": "JurajCalc_v1.15.0_Build_64_R6_Voice_Equals_Finish_Routing_WORKING_NOT_RELEASE/STANDARD_CONFORMANCE.json"
+    },
+    "TradeBook": {
+      "mode": "CURRENT_ZIP_REOPENED",
+      "sourceZip": "TradeBook_v2.1.0_Build_280_Architecture_Project_Cleanup_WORKING_NOT_RELEASE(1).zip",
+      "sha256": "f0a4a098f038ed7b9e076bd5e8302165c556f156f72d72efc2ff7ab01fc2e95d",
+      "entryCount": 1089,
+      "zipCRC": "PASS",
+      "rootManifest": null
+    },
+    "Lex Drive": {
+      "mode": "CURRENT_ZIP_REOPENED",
+      "sourceZip": "LexDrive_v1.23.0_Build_325_RC_VALIDATION_PENDING.zip",
+      "sha256": "a526c979dc3034fdd02d5a460d03238ed4ea871212b09243ab2b2bfafd7b7153",
+      "entryCount": 6128,
+      "zipCRC": "PASS",
+      "rootManifest": "LexDrive_v1.23.0_Build_325_RC_VALIDATION_PENDING/STANDARD_CONFORMANCE.json"
+    },
+    "Strážca Termínov": {
+      "mode": "HISTORICAL_SOURCE_AUDIT_ONLY",
+      "sourceSha256": "c390df49fd4f88e915b08ec7053ed151a927cc92d8e429384b6ce63319fcd0c4",
+      "sourceAuditDate": "2026-10-22",
+      "auditReport": "IbaJuraj_Standard_RC4_C04_C05_Actual_Evidence_and_Source_Capability_Audit_2026-10-22.md",
+      "currentZipReopened": false
+    },
+    "Peňaženka Kariet": {
+      "mode": "HISTORICAL_SOURCE_AUDIT_ONLY",
+      "sourceSha256": "6bcec4d9f744d869c51c6705a9cd7619d24ad72ccc5dc2ad4e50b396402b5c9b",
+      "sourceAuditDate": "2026-10-22",
+      "auditReport": "IbaJuraj_Standard_RC4_C04_C05_Actual_Evidence_and_Source_Capability_Audit_2026-10-22.md",
+      "currentZipReopened": false
+    }
+  },
+  "centralCapabilityInventoryCounts": {
+    "PENDING_SCOPE; DO_NOT_ASSERT_FALSE_OR_NA": 29,
+    "TRUE_SOURCE_OBSERVED; RUNTIME_PENDING": 14,
+    "TRUE_SOURCE_OBSERVED_WITH_CONFLICT; APP_RELEASE_PENDING": 2
+  }
+}

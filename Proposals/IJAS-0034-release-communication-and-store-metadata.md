@@ -29,3 +29,8 @@ Dôkazy: kontrola textov oproti vydaným funkciám, porovnanie webu so zverejnen
 ## Rozhodnutie
 
 **Výsledok:** accepted pre pripravovanú 1.9.0 RC1; stabilná 1.8.0 a jej machine-readable katalóg sa nemenia. Ide o novú kompatibilnú contract family (MINOR).
+
+
+## Rozhodnutie o rozsahu RC4 — 29.11.2026
+
+Tento prijatý návrh z `main` zostáva identifikovaný ako `IJAS-0034`; historické označenie cieľa 1.9.0 RC1 vyššie neznamená normatívne vydanie. Vlastník schválil **odloženie zavedenia `STD-RELEASE-COMMS-001` do nasledujúcej minor verzie po 1.9.0**. Standard 1.9.0 RC4 zachováva presne 138 pravidiel a `STD-RELEASE-COMMS-001` nie je v jeho `CONFORMANCE_CATALOG.json`. Existujúci News pilot a jeho dôkazy sú samostatné prevádzkové pozorovania, nie certifikácia ďalších aplikácií. Zmena rozsahu neautorizuje merge ani tag.
