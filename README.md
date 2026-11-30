@@ -1,51 +1,27 @@
-# IbaJuraj Application Standard 1.9.0 RC4
+# IbaJuraj Application Standard 1.9.0
 
-This branch contains the **candidate IbaJuraj Application Standard 1.9.0 RC4**. Stable public authority remains **1.8.0** (`standard-v1.8.0`).
+**Stable-promotion review.** This isolated branch prepares the stable 1.9.0 package. Public `main` and tag `standard-v1.8.0` remain unchanged until the owner separately approves merging and creating `standard-v1.9.0`.
 
-RC4 is a non-breaking extension of RC3: **134 inherited candidate rules unchanged + four capability-scoped rules = 138 candidate rules**.
+## Scope
 
-## New cross-app contracts
+The machine-readable catalog has **138 unique `STD-*` rules**: 119 inherited from stable 1.8.0 plus 2 RC1, 10 RC2, 3 RC3, and 4 RC4 compatible additions. No rule object is removed or silently waived. Scope is frozen at 138; proposed `STD-RELEASE-COMMS-001` is intentionally deferred to the next minor version. The two proposal identities remain distinct: `IJAS-0034` (release communications) and `IJAS-0042` (async invite responsiveness).
 
-- `STD-BACKUP-001` — portable archives: complete scope/manifest, integrity, authenticated encryption where sensitive, safe handling of recovery keys and excluded secrets.
-- `STD-BACKUP-002` — restore preflight: compatible schema, read-only preview, atomic/transactional activation, rollback and **actual cross-device restore proof**.
-- `STD-SHARE-001` — recipient data parity: accepted invitation is not evidence that shared records arrived; no empty owner overwrite, edits/conflicts/revoke verified.
-- `STD-UPDATE-001` — accurate update provider/channel, last-success vs attempt retry, version-scoped snooze and non-blocking localized notice.
+New contracts: `STD-BACKUP-001` portable backup scope and integrity; `STD-BACKUP-002` safe restore/rollback; `STD-SHARE-001` durable recipient-shared content parity; `STD-UPDATE-001` accurate non-blocking update notices. Existing security, data, UI, AI governance and release-quality checks remain applicable per capability and phase.
 
-Existing iPad/viewport rules, AI governance and Release Inspector cadence are preserved without redundant rule IDs. `IbaJuraj DataKit` and `App Update Kit` are optional patterns, not mandated dependencies.
+## Validation
 
-## Validate
-
-~~~bash
+```bash
 bash Checks/validate-standard.sh
-python3 Checks/validate-conformance-catalog.py
 python3 -m unittest Checks/test_validate_app_conformance.py
-~~~
+python3 Checks/validate-app-conformance.py --standard-root . --app-root /path/to/app --phase release-candidate
+```
+
+A declaration or test name alone is not evidence. `unit`/`ui`/`runtime` results require genuine executed artifacts, matching exact source/build identity, runner and timestamps, and SHA256 verification. Missing release evidence remains `PENDING` rather than `PASS`.
 
 ## Governance
 
-- Public stable: `main` / `standard-v1.8.0` (unmodified).
-- RC4 candidate: `standard-1.9.0-rc4-data-continuity-updates`.
-- Proposed tag: `standard-v1.9.0-rc4` — **not published**.
-- RC3 Draft PR #12 remains a predecessor, not a stable release.
-- Static PASS ≠ Build/Test PASS ≠ device-level data recovery/shared-content PASS. Promotion requires independent app evidence.
+Central C-04 positive pilot uses Calculator 1.15.0 Build64 R10 (62/62 native tests, one successful ROOT UI family) and passed the validator's positive checks within an overall `PENDING/exit2`. C-05 central capability register is complete, but unproven per-app capabilities and full release acceptances remain pending. See `C04_CENTRAL_PILOT_2026-11-30.md` and `Proposals/IJAS-0041-central-standard-promotion-vs-app-release-adr.md`.
 
-## RC4 consolidation — before app adoption
+No new iOS binary, Cloudflare worker, Telegram bot, App Store deployment or application-standard adoption occurs by changing this repository. The new stable tag requires a separate owner decision after fresh exact-head CI and risk review.
 
-The 138 rule IDs are unchanged. Use `--phase development` for targeted checks, `--phase release-candidate` for nominated production candidates, and `--phase post-release` for supported monitoring. Omitting `--phase` conservatively defaults to release-candidate.
-
-- `STD-DIAG-001`: internal/developer Full App Check **or equivalent external CI diagnostic**.
-- `STD-LOC-005`: only when the app offers an in-app language selector, otherwise N/A.
-- `STD-AUTH-SOURCE-001`: offline legal/normative sources; source/freshness/staleness evidence for live external feeds.
-- `STD-SHARE-001`: persistent shared content, not access-control-only flows.
-- `STD-POSTRELEASE-001`: mandatory after production release if monitoring is supported; does not block prior RC submissions.
-- Every rule has a descriptive machine-readable title; inherited titles are non-normative labels.
-
-For `unit`, `ui`, `runtime` and passed screen families, a test name or Markdown gate link is **PENDING, not PASS**, until matched by execution evidence with exact app/version/build/sourceRevision/phase, timestamp, runner, check ID, device/OS when applicable and SHA256-verified raw artifact.
-
-See [EXECUTION_EVIDENCE_CONTRACT.md](EXECUTION_EVIDENCE_CONTRACT.md) for the declaration and acceptance semantics. These candidate rules are not automatically retroactive to apps pinned to stable 1.8.0.
-
-```bash
-python3 Checks/validate-app-conformance.py --app-root /path/to/app --standard-root . --phase development
-python3 Checks/validate-app-conformance.py --app-root /path/to/app --standard-root . --phase release-candidate
-python3 Checks/validate-app-conformance.py --app-root /path/to/app --standard-root . --phase post-release
-```
+Relevant source docs: [Normative Standard](IBAJURAJ_APPLICATION_STANDARD.md), [Execution evidence](EXECUTION_EVIDENCE_CONTRACT.md), [Migration](MIGRATION_1.9.0.md), [Checklist](RELEASE_CHECKLIST_1.9.0.md), [Release notes](RELEASE_NOTES_1.9.0.md).

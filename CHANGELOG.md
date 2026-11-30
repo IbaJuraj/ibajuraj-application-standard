@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.9.0 — stable promotion preparation, 2026-11-30
+- Prepared promotion of 138 normatively unchanged RC4 rule records to active 1.9.0 metadata, schema, release notes and complete integrity manifest.
+- Central C-04 native+ROOT UI pilot accepted with authentic primary evidence; incomplete app acceptance remains PENDING.
+- C-05 applicability register and IJAS-0041 separation preserved. `STD-RELEASE-COMMS-001` remains deferred.
+- Actual publication requires new exact-head CI and separate explicit owner merge/tag approval; the existing public 1.8.0 stays current until then.
+
+
 ## 1.9.0 RC4 – 2026-10-16 (candidate)
 
 ### Main synchronization and scope freeze — 29 November 2026

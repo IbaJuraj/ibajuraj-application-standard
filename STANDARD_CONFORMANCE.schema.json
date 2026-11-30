@@ -16,7 +16,7 @@
       "const": "1.9.0"
     },
     "standardCandidate": {
-      "const": "RC4"
+      "const": null
     },
     "app": {
       "type": "object",

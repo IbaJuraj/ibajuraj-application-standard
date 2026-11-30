@@ -11,25 +11,32 @@ version=(r/'STANDARD_VERSION').read_text().strip()
 meta=json.loads((r/'standard.json').read_text())
 cat=json.loads((r/'CONFORMANCE_CATALOG.json').read_text())
 
-# standard.json / STANDARD_VERSION continue to describe the current stable
-# public authority even while a newer RC candidate is being reviewed.
-if version!='1.8.0': errors.append('STANDARD_VERSION != 1.8.0')
-if meta.get('version')!='1.8.0': errors.append('standard.json version != 1.8.0')
+# standard.json / STANDARD_VERSION describe the proposed stable 1.9.0
+# publication state on this isolated promotion branch; main remains unchanged.
+if version!='1.9.0': errors.append('STANDARD_VERSION != 1.9.0')
+if meta.get('version')!='1.9.0': errors.append('standard.json version != 1.9.0')
 if meta.get('status')!='active': errors.append('standard.json status != active')
 if meta.get('candidate') is not None: errors.append('standard.json candidate must be null')
-if meta.get('stableAuthority')!='1.8.0': errors.append('stableAuthority != 1.8.0')
-if meta.get('ruleCount')!=119: errors.append('stable ruleCount != 119')
-if meta.get('source',{}).get('releaseTag')!='standard-v1.8.0': errors.append('stable releaseTag != standard-v1.8.0')
+if meta.get('stableAuthority')!='1.9.0': errors.append('stableAuthority != 1.9.0')
+if meta.get('ruleCount')!=138: errors.append('stable ruleCount != 138')
+if meta.get('source',{}).get('releaseTag')!='standard-v1.9.0': errors.append('stable releaseTag != standard-v1.9.0')
 
-required=['IBAJURAJ_APPLICATION_STANDARD.md','DESIGN_TOKENS.md','REFERENCE_PATTERNS.md','TEST_MATRIX_1.8.0.md','RELEASE_CHECKLIST_1.8.0.md','MIGRATION_1.8.0.md','CONFORMANCE_CATALOG.json','STANDARD_CONFORMANCE_TEMPLATE.json','STANDARD_CONFORMANCE.schema.json','RELEASE_NOTES_1.8.0.md','RC1_INTEGRATION_GAP_AUDIT.md','RC2_STATIC_AUDIT.md']
+required=['IBAJURAJ_APPLICATION_STANDARD.md','DESIGN_TOKENS.md','REFERENCE_PATTERNS.md','TEST_MATRIX_1.9.0.md','RELEASE_CHECKLIST_1.9.0.md','MIGRATION_1.9.0.md','CONFORMANCE_CATALOG.json','STANDARD_CONFORMANCE_TEMPLATE.json','STANDARD_CONFORMANCE.schema.json','RELEASE_NOTES_1.9.0.md','RC1_INTEGRATION_GAP_AUDIT.md','RC2_STATIC_AUDIT.md']
 for f in required:
     if not (r/f).is_file(): errors.append(f'missing {f}')
 for k in ['testMatrix','releaseChecklist','migration','releaseNotes','integrationGapAudit']:
     p=meta.get('documents',{}).get(k)
     if not p or not (r/p).is_file(): errors.append(f'document pointer {k} invalid: {p}')
 
-# Candidate-specific companion documents are validated without replacing the
-# stable metadata authority until promotion.
+# Stable 1.9.0 is active here. A future candidate branch may keep this
+# stable authority while adding a higher-version candidate catalog.
+if cat.get('status')=='active':
+    if cat.get('candidate') is not None:
+        errors.append('active catalog candidate must be null')
+    if cat.get('standardVersion') != version:
+        errors.append('active catalog version must equal stable version')
+elif cat.get('status')!='candidate':
+    errors.append('catalog must be active or candidate')
 if cat.get('status')=='candidate':
     candidate=cat.get('candidate')
     candidate_version=cat.get('standardVersion')

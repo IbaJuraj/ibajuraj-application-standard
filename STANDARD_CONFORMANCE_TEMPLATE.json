@@ -1,7 +1,7 @@
 {
   "$schema": "./STANDARD_CONFORMANCE.schema.json",
   "standardVersion": "1.9.0",
-  "standardCandidate": "RC4",
+  "standardCandidate": null,
   "app": {
     "name": "<App Name>",
     "productId": "<product-id>",

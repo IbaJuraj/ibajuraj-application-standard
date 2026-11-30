@@ -1,6 +1,6 @@
-# IbaJuraj Standard RC4 — Exact-Build Execution Evidence
+# IbaJuraj Standard 1.9.0 — Exact-Build Execution Evidence
 
-This document specifies the **candidate** execution evidence format. It prevents declaring PASS merely because a test name, Markdown section or report path exists. It does not by itself prove a physical runtime event occurred: use trusted native CI logs or signed/human-reviewed runtime reports as the primary artifact.
+This document specifies the **stable 1.9.0** execution evidence format. It prevents declaring PASS merely because a test name, Markdown section or report path exists. It does not by itself prove a physical runtime event occurred: use trusted native CI logs or signed/human-reviewed runtime reports as the primary artifact.
 
 ## Phases
 
@@ -19,7 +19,7 @@ A candidate app's `STANDARD_CONFORMANCE.json` includes these fields *alongside* 
 ~~~json
 {
   "standardVersion": "1.9.0",
-  "standardCandidate": "RC4",
+  "standardCandidate": null,
   "app": {
     "name": "ExampleApp",
     "productId": "example.identifier",
@@ -41,7 +41,7 @@ A candidate app's `STANDARD_CONFORMANCE.json` includes these fields *alongside* 
 {
   "schemaVersion": 1,
   "standardVersion": "1.9.0",
-  "standardCandidate": "RC4",
+  "standardCandidate": null,
   "phase": "release-candidate",
   "app": {
     "name": "ExampleApp",
@@ -80,7 +80,7 @@ Replace all fictitious identities, placeholders, hashes and "pass" claims with a
 
 ## Interpretation
 
-- **PASS:** catalog, candidate, phase and exact app version/build/source revision match; recorded executed result is pass with real check ID, timezone-aware timestamp, runner, raw output and SHA256. UI/runtime also require device+OS context.
+- **PASS:** catalog, stable marker, phase and exact app version/build/source revision match; recorded executed result is pass with real check ID, timezone-aware timestamp, runner, raw output and SHA256. UI/runtime also require device+OS context.
 - **PENDING (exit 2 for release blockers):** applicable rule lacks the report, lacks a result or marks it pending. `test` or `runtimeGate` alone is not enough.
 - **FAIL (exit 1):** explicitly failed or malformed result, wrong app/version/build/source revision/phase, invalid artifact path, absent raw output, missing required device/time/runner, or hash mismatch.
 - **N/A:** genuinely inapplicable capability or phase.

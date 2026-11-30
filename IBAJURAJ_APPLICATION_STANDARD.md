@@ -1,23 +1,23 @@
 # IbaJuraj Application Standard
 
-**Verzia:** 1.9.0 RC4  
-**Stav:** Candidate / RC  
-**Dátum kandidáta:** 16. októbra 2026  
+**Verzia:** 1.9.0
+**Stav:** Stable (pripravené na merge/tag; na vetve main až po schválení)
+**Dátum vydávacieho návrhu:** 30. novembra 2026
 **Vlastník:** IbaJuraj  
-**Stable verejná autorita:** 1.8.0 (`standard-v1.8.0`)  
-**Candidate vetva:** `standard-1.9.0-rc4-data-continuity-updates`
+**Predchádzajúca stabilná autorita:** 1.8.0 (`standard-v1.8.0`)
+**Vydávacia revízia:** založená na `standard-1.9.0-rc4-data-continuity-updates`; publikácia vyžaduje samostatné schválenie
 
-> Verzia 1.9.0 RC4 je kompatibilný kandidát nad RC3. Stabilnou verejnou autoritou zostáva 1.8.0. Zachováva všetkých 134 pravidiel RC3 a pridáva štyri capability-aware kontrakty pre prenositeľné zálohy, bezpečnú obnovu, skutočný zdieľaný obsah a aktualizačné upozornenia. Kandidátsky katalóg má **138 pravidiel**; nejde o stable release.
+> Verzia 1.9.0 je kompatibilná normatívna aktualizácia nad 1.8.0. Zachováva všetkých 119 stabilných ID a prenáša 19 kandidátskych pravidiel RC1–RC4 vrátane štyroch pre zálohovanie, obnovu, zdieľaný obsah a upozornenia. Stabilný katalóg má **138 pravidiel**. Táto vetva je návrh na publikáciu; verejná autorita 1.8.0 sa zmení až po merge a stabilnom tagu.
 
 ## 1. Záväznosť
 
 Pravidlá `MUST`/`MUST NOT` sú povinné iba vtedy, keď sú **aplikovateľné na deklarované funkcie a fázu kontroly**. Neuzavretá release-blocking povinnosť blokuje príslušný Release Candidate bez platnej ADR výnimky. `SHOULD` vyžaduje zdôvodnenie, nie automatické blokovanie. Neaplikovateľné pravidlá sú N/A. Rozlišujú sa kontrolné fázy `development`, `release-candidate`, `post-release`; spätnokompatibilné CLI bez `--phase` volí konzervatívne `release-candidate`. Vydávací workflow MUSÍ spustiť `--phase release-candidate` explicitne, a nie vývojový režim. Žiadne označenie `implemented`, cesta k testu alebo existujúci textový súbor samy osebe nedokazujú test PASS.
 
-Candidate pravidlá sa používajú na adopciu a validáciu, kým nie je príslušná minor verzia promovovaná na stable.
+Od publikovania stabilnej verzie 1.9.0 sa nové pravidlá aplikujú len na nasledujúce explicitné adopcie a release gates jednotlivých aplikácií; bez automatického repinovania starších buildov.
 
-## 2. Integrácia 1.9 RC4
+## 2. Integrácia 1.9.0 (pôvod RC1–RC4)
 
-1.9.0 RC4 má **138 pravidiel**:
+1.9.0 má **138 pravidiel**:
 - 119 pravidiel zdedených zo stabilnej 1.8.0 bez zmeny ich významu,
 - 2 pravidlá pridané v RC1: `STD-ASYNC-002` a `STD-AUTH-SOURCE-001`,
 - 10 pravidiel pridaných v RC2 pre Release Candidate Quality Gate a Intelligent Self-Audit,
