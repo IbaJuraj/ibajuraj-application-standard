@@ -1,21 +1,21 @@
 # IbaJuraj Application Standard
 
-**Verzia:** 1.9.0
-**Stav:** Stable (pripravené na merge/tag; na vetve main až po schválení)
-**Dátum vydávacieho návrhu:** 30. novembra 2026
+**Verzia pripravovaného PATCH balíka:** 1.9.1  
+**Stav balíka:** REVIEW CANDIDATE — metadáta predpokladajú budúcu aktívnu 1.9.1 až po samostatnom schválení merge/tag; ešte nie je zverejnená.  
+**Príprava:** 30. novembra 2026  
 **Vlastník:** IbaJuraj  
-**Predchádzajúca stabilná autorita:** 1.8.0 (`standard-v1.8.0`)
-**Vydávacia revízia:** založená na `standard-1.9.0-rc4-data-continuity-updates`; publikácia vyžaduje samostatné schválenie
+**Posledná publikovaná stabilná autorita:** 1.9.0 (`standard-v1.9.0`)  
+**Predchodca kódu:** P1 oprava z PR #17 (`7f9df189632c2c34b8a6cd939e8823385e77c1f9`).
 
-> Verzia 1.9.0 je kompatibilná normatívna aktualizácia nad 1.8.0. Zachováva všetkých 119 stabilných ID a prenáša 19 kandidátskych pravidiel RC1–RC4 vrátane štyroch pre zálohovanie, obnovu, zdieľaný obsah a upozornenia. Stabilný katalóg má **138 pravidiel**. Táto vetva je návrh na publikáciu; verejná autorita 1.8.0 sa zmení až po merge a stabilnom tagu.
+> **PATCH 1.9.1** opravuje len validáciu voliteľného vnoreného `report.app.sourceRevision` a zjednocuje identitu/versionované dokumenty balíka. Všetkých **138 normatívnych pravidiel, ich ID, úrovne a aplikovateľnosť sú nezmenené** oproti vydanej 1.9.0. Nemení sa žiadna aplikácia ani jej dátové úložisko. Staršie informácie o RC1–RC4 v nasledujúcich sekciách dokumentujú **históriu vydania 1.9.0**, nie nový rozsah 1.9.1. Tento súbor nie je potvrdenie publikácie.
 
 ## 1. Záväznosť
 
 Pravidlá `MUST`/`MUST NOT` sú povinné iba vtedy, keď sú **aplikovateľné na deklarované funkcie a fázu kontroly**. Neuzavretá release-blocking povinnosť blokuje príslušný Release Candidate bez platnej ADR výnimky. `SHOULD` vyžaduje zdôvodnenie, nie automatické blokovanie. Neaplikovateľné pravidlá sú N/A. Rozlišujú sa kontrolné fázy `development`, `release-candidate`, `post-release`; spätnokompatibilné CLI bez `--phase` volí konzervatívne `release-candidate`. Vydávací workflow MUSÍ spustiť `--phase release-candidate` explicitne, a nie vývojový režim. Žiadne označenie `implemented`, cesta k testu alebo existujúci textový súbor samy osebe nedokazujú test PASS.
 
-Od publikovania stabilnej verzie 1.9.0 sa nové pravidlá aplikujú len na nasledujúce explicitné adopcie a release gates jednotlivých aplikácií; bez automatického repinovania starších buildov.
+Od publikovania stabilnej verzie 1.9.0 sa jej pravidlá aplikujú iba na explicitné adopcie jednotlivých aplikácií. PATCH 1.9.1 nepridáva žiadne nové pravidlá a **automaticky neprepína** staršie buildy ani ich konformitné dôkazy.
 
-## 2. Integrácia 1.9.0 (pôvod RC1–RC4)
+## 2. Historická integrácia 1.9.0 (pôvod RC1–RC4; v 1.9.1 bez zmeny)
 
 1.9.0 má **138 pravidiel**:
 - 119 pravidiel zdedených zo stabilnej 1.8.0 bez zmeny ich významu,
@@ -454,14 +454,16 @@ Ostatné nové RC2 pravidlá sú cross-app release-quality kontrakty. Konkrétny
 - Pri `unit`, `ui` alebo `runtime` pravidle je `implemented` iba deklarácia. Skutočný PASS vyžaduje zhodný záznam v `executionEvidence.file`, s identitou konkrétneho buildu, zdrojovým revision, výsledkom PASS, vykonávacím časom, runnerom a kontrolným súčtom primárneho výstupu (CI log/report alebo runtime acceptance príloha); pri UI/runtime aj kontext zariadenia/OS. Súbor s odkazom alebo syntetický fixture nie je dôkazom produkčnej zhody.
 - Bez reportu je výsledok `PENDING`; pri chybnom manifeste, neplatnom hashi, nesprávnom builde alebo zlyhanom teste je výsledok `FAIL`. `N/A` sa zapisuje iba pri neaplikovateľnom pravidle. ADR výnimka zostáva explicitná a samostatná.
 - Pri reálnej adopcii sú autoritatívne CI výsledky a dokumentovaný manuálny test na presnom builde; samotné hlásenie validátora `PASS` znamená formálne overenú stopu, nie nezávislé potvrdenie fyzického správania bez dôveryhodných vykonávacích dôkazov.
-- Stabilná autorita `1.8.0` ani počet `138` pravidiel sa touto konsolidáciou nemení.
+- Historicky sa pri konsolidácii RC4 nemenila stabilná autorita `1.8.0` ani počet `138` pravidiel; po oficiálnom vydaní 1.9.0 sa stabilná autorita zmenila na 1.9.0, a PATCH 1.9.1 zachováva všetkých 138 pravidiel.
 
-## 12. Release stav
+## 12. Release stav — PATCH 1.9.1 (nepublikované)
 
-`standard-v1.8.0` zostáva stabilná verejná autorita.
+`standard-v1.9.0` je **posledné oficiálne publikované vydanie**. Zdrojové metadáta v tejto izolovanej prípravnej vetve sú nastavené na plánovanú aktívnu verziu 1.9.1, aby mohli CI a validátor otestovať presné finálne vydávacie balenie. **Bez výslovného rozhodnutia vlastníka sa tento kandidát nestáva verejnou stabilnou autoritou.** Žiadny nový tag/release nebol vytvorený a pôvodný tag sa nesmie meniť.
 
-`standard-1.9.0-rc4-data-continuity-updates` je kandidátska vetva nad RC3. Promotion na stable 1.9.0 vyžaduje validný **138-rule katalóg**, pilotné Release Inspector a AI dôkazy z RC3 aj nové cross-device backup/restore/share/update dôkazy z RC4. Stable 1.8.0 ostáva nezmenená.
+`STD-EVIDENCE-001` si zachováva význam aj aplikovateľnosť. Oprava odmieta v reporte *prítomné* vnorené `app.sourceRevision`, ak je iné ako v manifeste aplikácie; neprítomnosť staršieho voliteľného poľa je kompatibilná. Ostatné pravidlá aj ich podmienky zostávajú nezmenené. Dôkazy konkrétnych aplikácií musia byť samostatné a viazané na ich presný build. Aktuálna exekučná stopa opravného nástroja sama osebe nie je potvrdením vykonania fyzického testu.
+
+**Podmienky budúceho vydania:** kompletný hash manifest, 49 regresných testov, samostatný presný zdrojový/dôkazový audit, schválenie vlastníkmi a post-merge CI, až potom anotovaný `standard-v1.9.1` a GitHub Release. Prekladové/komunikačné a konsolidačné pravidlá zostávajú mimo tohto PATCH vydania.
 
 ## Scope coordination — 29 November 2026 (informative, not a new RC4 rule)
 
-`IJAS-0034-release-communication-and-store-metadata.md` from merged main PR #14 is **accepted as a future proposal**, with `STD-RELEASE-COMMS-001` deferred to the next minor version after 1.9.0. No release-communications rule has been added to the 138-rule RC4 machine-readable catalog. The unrelated invite responsiveness proposal is now `IJAS-0042`; the existing `STD-ASYNC-002` contract remains unchanged. Stable 1.8.0 remains public authority until separate promotion approval.
+`IJAS-0034-release-communication-and-store-metadata.md` from merged main PR #14 is **accepted as a future proposal**, with `STD-RELEASE-COMMS-001` deferred to the next minor version after 1.9.0. No release-communications rule has been added to the 138-rule RC4 machine-readable catalog. The unrelated invite responsiveness proposal is now `IJAS-0042`; the existing `STD-ASYNC-002` contract remains unchanged. Historical context: 1.8.0 remained public authority until 1.9.0 was published on 30 November 2026; as of this 1.9.1 draft, 1.9.0 is the latest public authority.

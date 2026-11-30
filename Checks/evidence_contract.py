@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact-build execution evidence checks for IbaJuraj Standard 1.9.0.
+"""Exact-build execution evidence checks for IbaJuraj Standard 1.9.1.
 
 This validates recorded results, scope, and primary artifact integrity; it does
 not manufacture an execution or replace independent runtime acceptance.

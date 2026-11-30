@@ -1,6 +1,6 @@
-# IbaJuraj Standard 1.9.0 — Exact-Build Execution Evidence
+# IbaJuraj Standard 1.9.1 — Exact-Build Execution Evidence
 
-This document specifies the **stable 1.9.0** execution evidence format. It prevents declaring PASS merely because a test name, Markdown section or report path exists. It does not by itself prove a physical runtime event occurred: use trusted native CI logs or signed/human-reviewed runtime reports as the primary artifact.
+This document specifies the **stable 1.9.1** execution evidence format. It prevents declaring PASS merely because a test name, Markdown section or report path exists. It does not by itself prove a physical runtime event occurred: use trusted native CI logs or signed/human-reviewed runtime reports as the primary artifact.
 
 ## Phases
 
@@ -18,7 +18,7 @@ A candidate app's `STANDARD_CONFORMANCE.json` includes these fields *alongside* 
 
 ~~~json
 {
-  "standardVersion": "1.9.0",
+  "standardVersion": "1.9.1",
   "standardCandidate": null,
   "app": {
     "name": "ExampleApp",
@@ -40,7 +40,7 @@ A candidate app's `STANDARD_CONFORMANCE.json` includes these fields *alongside* 
 ~~~json
 {
   "schemaVersion": 1,
-  "standardVersion": "1.9.0",
+  "standardVersion": "1.9.1",
   "standardCandidate": null,
   "phase": "release-candidate",
   "app": {
@@ -91,3 +91,7 @@ A self-declared PASS JSON with a fabricated file is NOT genuine execution. The v
 ## Privacy and security
 
 Do not publish recovery keys, API tokens, wallet secrets, unredacted personal records, private backup archives or credentials in a conformance evidence bundle. Redact any test data and metadata as needed. Keep app-specific cloud identities, encryptions keys and account data separate.
+
+## Patch compatibility note (1.9.1)
+
+The optional nested `report.app.sourceRevision` must match `manifest.app.sourceRevision` whenever present. Legacy reports omitting that nested field remain accepted. The required top-level `report.sourceRevision` remains independently checked. This metadata check does **not** attest physical execution authenticity. Older 1.9.0 applications do not automatically adopt 1.9.1.

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "standardVersion": "1.9.0",
+  "standardVersion": "1.9.1",
   "status": "active",
   "candidate": null,
-  "stableAuthority": "1.9.0",
-  "proposedTag": "standard-v1.9.0",
+  "stableAuthority": "1.9.1",
+  "proposedTag": "standard-v1.9.1",
   "ruleCount": 138,
   "rules": [
     {
