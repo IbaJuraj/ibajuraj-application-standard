@@ -163,3 +163,11 @@ The internal diagnostics surface should expose a single **Full App Check** actio
 ## 12. RC4 executed evidence — distinct from declarations
 
 Older examples above with `implemented` and `test`/`runtimeGate` are **only declarations** for 1.9.0 RC4, not standalone PASS evidence. Each implemented unit/UI/runtime rule and each passed screen family requires a matching `executionEvidence.file` record with exact build/source/phase, runner, timestamp, primary artifact and verified SHA256. See [EXECUTION_EVIDENCE_CONTRACT.md](EXECUTION_EVIDENCE_CONTRACT.md). Normal development checks use `--phase development`; a nominated production release must run `--phase release-candidate`.
+
+## Settings UI 1.0 — schválený dizajn, návrh pre ďalšiu normatívnu revíziu
+
+Použiť `SETTINGS_UI_SPECIFICATION.md` a `SETTINGS_UI_PROFILE.json`. Jazyk → Vzhľad → Haptická odozva; Vzhľad je vnorená stránka (režim, prispôsobenie, reset). Poradie skupín podľa profilu; nepodporované vynechať. Pomoc a informácie: Návod → Novinky → Kontakt → O aplikácii. About → Kontakt je ten istý cieľ, nie nová paralelná implementácia. Aktualizácie aplikácie → Stav kontroly. R16 je pilotový zdroj s Build/Test potvrdeným vlastníkom a SK/tmavými screenshotmi; R17 je dokončovacia revízia, natívne PENDING.
+
+Pri zmene vzhľadu používať dynamické hodnoty a stabilnú identitu NavigationStack; nie `.id()` odvodzované od témy alebo režimu. Staré referenčné príklady vyššie sú historické; po vydaní novej normatívnej verzie sa nahradia schválenou referenciou.
+
+Pri zmene ikony zdieľať potvrdený stav OS medzi výberom, súhrnom a About; neznámy stav neprepisovať, synchronizácia iba číta OS. Počty položiek lokalizovať podľa efektívneho jazyka aplikácie.
