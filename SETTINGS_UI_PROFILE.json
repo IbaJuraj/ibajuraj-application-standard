@@ -1,0 +1,75 @@
+{
+  "profile": "IbaJuraj Settings UI 1.0",
+  "state": "owner-approved-design; future normative revision pending",
+  "order": [
+    "application",
+    "features",
+    "accountSharing",
+    "dataSecurity",
+    "dataManagement",
+    "updates",
+    "helpInformation"
+  ],
+  "items": {
+    "application": [
+      "language",
+      "appearance",
+      "haptics"
+    ],
+    "accountSharing": [
+      "profile",
+      "people",
+      "sharedContent",
+      "invitations"
+    ],
+    "dataSecurity": [
+      "security",
+      "cloudSync",
+      "backupRestore",
+      "archive"
+    ],
+    "dataManagement": [
+      "import",
+      "export",
+      "dataCheck",
+      "reports"
+    ],
+    "updates": [
+      "appUpdate",
+      "contentUpdate"
+    ],
+    "helpInformation": [
+      "guide",
+      "news",
+      "contact",
+      "about"
+    ],
+    "appearance": [
+      "displayMode",
+      "theme",
+      "buttonColor",
+      "appIcon",
+      "resetAppearance"
+    ]
+  },
+  "referenceApp": {
+    "id": "jurajcalc",
+    "version": "1.15.0",
+    "build": 66,
+    "revision": "R17",
+    "features": [
+      "launchMode",
+      "keypad",
+      "currency",
+      "discounts"
+    ],
+    "acceptance": "offline PASS; native R17 pending; R16 native owner-confirmed and SK/dark visual sample"
+  },
+  "notes": [
+    "Only supported rows; omitted groups preserve relative order.",
+    "Application-specific functions may add unique semantic IDs; no duplicate implementation.",
+    "An optional merged data-management section is represented with a documented exception, not silently failed.",
+    "macOS platform adaptation documented separately.",
+    "If OS exposes confirmed icon, selection, summary and About share confirmed state; no write on synchronization."
+  ]
+}

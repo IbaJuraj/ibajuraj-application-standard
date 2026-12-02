@@ -9,6 +9,22 @@
 
 > **PATCH 1.9.1** opravuje len validáciu voliteľného vnoreného `report.app.sourceRevision` a zjednocuje identitu/versionované dokumenty balíka. Všetkých **138 normatívnych pravidiel, ich ID, úrovne a aplikovateľnosť sú nezmenené** oproti vydanej 1.9.0. Nemení sa žiadna aplikácia ani jej dátové úložisko. Staršie informácie o RC1–RC4 v nasledujúcich sekciách dokumentujú **históriu vydania 1.9.0**, nie nový rozsah 1.9.1. Tento súbor nie je potvrdenie publikácie.
 
+## Návrh následnej normatívnej revízie — Settings UI 1.0 (NEPUBLIKOVANÝ)
+
+Tento zdrojový návrh je odvodený z izolovaného PATCH 1.9.1 PR #18 HEAD `79732b8913f8de7da9166bad6333eadc02464306`. **Nie je súčasťou schváleného PATCH rozsahu 1.9.1**; pôvodné historické hlavičky nižšie patria jeho base. Nová normatívna verzia musí byť určená samostatným governance rozhodnutím. Navrhované konkretizácie existujúcich pravidiel (bez nových ID a bez zmeny aplikačných podmienok):
+
+- **STD-SETTINGS-001:** Aplikácia s Nastaveniami MUSÍ zachovať relatívne poradie podporovaných neprázdnych skupín a spoločných položiek podľa `SETTINGS_UI_SPECIFICATION.md` a `SETTINGS_UI_PROFILE.json`. Nepodporovanú položku vynechať, nie simulovať. Jazyk, ak je podporovaný, je prvý; Vzhľad nasleduje; haptika zostáva v Aplikácii. Novinky pred Kontaktom, O aplikácii posledné. Vývojárske funkcie mimo bežného menu. Správa údajov MÔŽE byť zlúčená do Údajov a zabezpečenia pri malom rozsahu.
+- **STD-SETTINGS-002:** Ak je podporovaný vzhľad, MUSÍ byť prístupný v samostatnom podmenu Vzhľad. Režim zobrazenia pred prispôsobením; téma → farba tlačidiel → ikona, iba ak podporované; reset vzhľadu na konci s potvrdením rozsahu. Zmena nesmie rozbiť navigáciu ani meniť iné údaje.
+- **STD-COMPONENT-001/003/004/005:** Rovnaké sémantické roly používajú jednotné identifikátory a referenčné komponenty. Adaptívne tokeny v `DESIGN_TOKENS.md`; nevyžadovať rigidný rozmer. Stav, výber, interná navigácia a externý odkaz majú rozdielne roly.
+- **STD-APPEARANCE-001/002/003:** Živá zmena, správny výber, trvalé uloženie a stabilná navigácia. Reset je viazaný iba na vzhľad; systémový výber ikony sa zapisuje po potvrdení OS; ak OS poskytuje potvrdený výber, zjednotiť stav pri otvorení aplikácie a príslušných podmenu bez automatickej požiadavky na zmenu ikony; neznámy stav neprepisovať.
+- **STD-HEADER-002:** Názov sekcie MUSÍ spresňovať obsah, nie opakovať názov navigačnej obrazovky (napr. Aktualizácie aplikácie → Stav kontroly).
+- **STD-ABOUT-001 až 006:** O aplikácii zostáva posledná bežná položka; existujúci kontrakt identity, privacy a support ostáva záväzný. Odkaz na Kontakt smeruje na rovnaký autoritatívny cieľ. Ak aplikácia umožňuje zmenu ikony, O aplikácii a výber ikony používajú zhodný aktuálny potvrdený stav.
+- **STD-UPDATE-001:** Ak aplikácia disponuje upozorneniami na aktualizácie, referenčný manuálny a automatický check patrí do skupiny Aktualizácie. Zachovať všetky pôvodné podmienky kanála, časov, cache, verzovania, chýb a neblokovania. TTL/retry sú referenčné, nie nové univerzálne fixné hodnoty. Oddeliť aktualizáciu obsahu.
+- **STD-UI-001:** RC matica MUSÍ pre príslušné funkcie doložiť poradie, všetky routy, návrat, živú zmenu a reset, adaptivitu, stavové varianty, zhodu lokalizácie a prístupnosť. Samotná statická mapa nie je UI/runtime dôkaz.
+
+Všetkých 138 objektov katalógu je zámerne nezmenených. Pred vydaním budúcej verzie prehodnotiť verziu, schému, template, migráciu, testovacie matice, manifest, validator evidence contract a autentickú aplikovateľnosť na každom projekte. Žiadne nové automatické PASS. Autorita pre súčasné aplikácie ostáva vydaný 1.9.0, kým nedôjde k explicitnej adopcii ďalšieho vydania.
+
+
 ## 1. Záväznosť
 
 Pravidlá `MUST`/`MUST NOT` sú povinné iba vtedy, keď sú **aplikovateľné na deklarované funkcie a fázu kontroly**. Neuzavretá release-blocking povinnosť blokuje príslušný Release Candidate bez platnej ADR výnimky. `SHOULD` vyžaduje zdôvodnenie, nie automatické blokovanie. Neaplikovateľné pravidlá sú N/A. Rozlišujú sa kontrolné fázy `development`, `release-candidate`, `post-release`; spätnokompatibilné CLI bez `--phase` volí konzervatívne `release-candidate`. Vydávací workflow MUSÍ spustiť `--phase release-candidate` explicitne, a nie vývojový režim. Žiadne označenie `implemented`, cesta k testu alebo existujúci textový súbor samy osebe nedokazujú test PASS.
