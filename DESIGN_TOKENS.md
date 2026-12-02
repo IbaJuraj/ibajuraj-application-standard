@@ -112,3 +112,19 @@ Custom bottom surface MAY vstúpiť do bottom safe area; jeho interaktívny obsa
 |---|---|
 | Primary root title | `ij.root.title` |
 | Nested/system navigation header | `ij.navigation.header` |
+
+## Settings UI 1.0 — návrh následnej normatívnej revízie
+
+| Token | Referencia R16 |
+|---|---:|
+| settings.horizontalInset | 20 pt |
+| settings.rowHorizontalInset | 16 pt |
+| settings.groupSpacing | 24 pt |
+| settings.cardRadius | 22 pt |
+| settings.iconSize | 36 pt |
+| settings.iconRadius | 10 pt |
+| settings.symbolSize | 17 pt semibold |
+| settings.rowMinHeight | 56 pt |
+| settings.separatorLeading | 64 pt |
+
+Adaptívne hodnoty, zachovať min. hit area 44 pt, Dynamic Type, kontrast a Reduce Transparency. Použiť zdieľané ID z SETTINGS_UI_SPECIFICATION.md; nové ID sú `ij.settings.appearance.row`, `ij.settings.appearance.page`, `ij.settings.update.row`, `ij.settings.update.page`, `ij.settings.update.check`, `ij.about.contact.row`. Nie nové STD pravidlá.
